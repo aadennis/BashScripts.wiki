@@ -13,4 +13,13 @@ Note the blurry text top left:
 
 ![image](https://github.com/aadennis/BashScripts/assets/11707983/e81dc6e9-f9a8-4901-947f-abe4008caf77)
 
+Then this script (yeah, yeah), creates a 3 second video from 1 image file...
+
+![image](https://github.com/aadennis/BashScripts/assets/11707983/675d579b-10ff-43cc-92ef-e70b58f9e50b)
+
+
+and this one creates a video from a wildcard find:
+
+![image](https://github.com/aadennis/BashScripts/assets/11707983/702cc204-7990-4bbd-87d1-c6b4a50288ae)
+
 
