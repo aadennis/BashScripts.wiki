@@ -1,0 +1,1 @@
+Drawtext: You cannot use standard `\n` type characters. It seems you have to play with the screen coordinates.
