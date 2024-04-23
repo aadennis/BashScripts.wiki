@@ -23,7 +23,16 @@ Note the blurry text top left:
 Now I can join the files together to create a single mpeg file that, for each image in the slideshow, will last for 3 seconds per image, and show the filename and datestamp of each images file.
 
 
-The command for that is: ffmpeg -framerate 1/3
+The command for that is:   
+`ffmpeg`  
+`-loop 1` a single   
+`-pattern_type glob`  
+`-i`  (path to jpg file)  
+`t 3 (duration of output video in seconds)   
+`-c:v libx264`  
+`-pix_fmt yuv420p`  
+`-r 25 `   (fps / frames per second) 
+`outfile.mp4 (no switch for this?)`  
 
 Then this script (yeah, yeah), creates a 3 second video from 1 image file...
 
@@ -39,7 +48,7 @@ The command for that is:
 `-pattern_type glob`  
 `-i "$fileset" (e.g. "test_artifacts/demo*.JPG")`  
 `-c:v libx264`  
-`-r 30 (fps / frames per second)`  
+`-r 30 `  
 `-pix_fmt yuv420p`  
 `outfile.mp4 (no switch for this?)`  
 
