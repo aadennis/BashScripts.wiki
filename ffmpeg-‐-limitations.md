@@ -33,15 +33,15 @@ Then this script (yeah, yeah), creates a 3 second video from 1 image file...
 
 and this one creates a video from a wildcard find:
 
-The command for that is:
-ffmpeg
--framerate 1/3 (says image plays at 1 third of its normal speed. ie 1 second -> 3 seconds)
--pattern_type glob
--i "$fileset" (e.g. "test_artifacts/demo*.JPG")
--c:v libx264
--r 30 (fps / frames per second)
--pix_fmt yuv420p
-outfile.mp4 (not switch for this?)
+The command for that is:   
+`ffmpeg`  
+`-framerate 1/3 (says image plays at 1 third of its normal speed. ie 1 second -> 3 seconds)`  
+`-pattern_type glob`  
+`-i "$fileset" (e.g. "test_artifacts/demo*.JPG")`  
+`-c:v libx264`  
+`-r 30 (fps / frames per second)`  
+`-pix_fmt yuv420p`  
+`outfile.mp4 (no switch for this?)`  
 
 
 ![image](https://github.com/aadennis/BashScripts/assets/11707983/702cc204-7990-4bbd-87d1-c6b4a50288ae)
