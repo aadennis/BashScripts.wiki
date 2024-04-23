@@ -26,13 +26,12 @@ Now I can join the files together to create a single mpeg file that, for each im
 The command for that is:   
 `ffmpeg`  
 `-loop 1` a single   
-`-pattern_type glob`  
 `-i`  (path to jpg file)  
 `t 3 (duration of output video in seconds)   
 `-c:v libx264`  
 `-pix_fmt yuv420p`  
 `-r 25 `   (fps / frames per second) 
-`outfile.mp4 (no switch for this?)`  
+`outfile.mp4 (no switch for this?)`    
 
 Then this script (yeah, yeah), creates a 3 second video from 1 image file...
 
@@ -50,7 +49,7 @@ The command for that is:
 `-c:v libx264`  
 `-r 30 `  
 `-pix_fmt yuv420p`  
-`outfile.mp4 (no switch for this?)`  
+`outfile.mp4 `    
 
 
 ![image](https://github.com/aadennis/BashScripts/assets/11707983/702cc204-7990-4bbd-87d1-c6b4a50288ae)
