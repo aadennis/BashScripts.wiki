@@ -7,13 +7,26 @@ Been away from this for a while. Main goal right now is a script to create a sli
 
 I had previously (2023) focussed on video files as input. For that, I had used Python as a wrapper around ffmpeg. But just because I feel like it, this time I am trying native ffmpeg in bash, and focussing on still images as input. Hence the slideshow. I'm doing my bash work in WSL (Ubuntu), but hopefully any bash work is entirely portable from there, say to Mark's Mac, if I choose to.
 
-Given some earlier one-liners in ffmpeg/bash, I had figured that it would be super-easy to get a result. Well, as ever, it has been very much 80/20. Right now [21.04.2024], [text_on_images.sh](https://github.com/aadennis/BashScripts/blob/main/ffmpeg/bash_cmds/text_on_images.sh) is my crowning glory. See its comment header. But this is what it does:
+Given some earlier one-liners in ffmpeg/bash, I had figured that it would be super-easy to get a result. Well, as ever, it has been very much 80/20. Right now [21.04.2024], [text_on_images.sh](https://github.com/aadennis/BashScripts/blob/main/ffmpeg/bash_cmds/text_on_images.sh) is my crowning glory. 
+From the comments for that script: 
+
+`Given a folder containing a set of image files,create a copy of those files (same name but different folder), only adding the filename and datestamp of each file as an overlay on the images.`
+
+This is an example of a single image:
 
 ![image](https://github.com/aadennis/BashScripts/assets/11707983/3cc78349-cb8f-4b36-9b0a-fc96fa977370)
 
 Note the blurry text top left:
 
 ![image](https://github.com/aadennis/BashScripts/assets/11707983/e81dc6e9-f9a8-4901-947f-abe4008caf77)
+
+Now I can join the files together to create a single mpeg file that, for each image in the slideshow, will last for 3 seconds per image, and show the filename and datestamp of each images file.
+
+The command for that is:
+ffmpeg
+-framerate 1/3
+
+
 
 Then this script (yeah, yeah), creates a 3 second video from 1 image file...
 
