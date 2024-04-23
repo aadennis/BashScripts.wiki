@@ -22,18 +22,27 @@ Note the blurry text top left:
 
 Now I can join the files together to create a single mpeg file that, for each image in the slideshow, will last for 3 seconds per image, and show the filename and datestamp of each images file.
 
-The command for that is:
-ffmpeg
--framerate 1/3
 
-
+The command for that is: ffmpeg -framerate 1/3
 
 Then this script (yeah, yeah), creates a 3 second video from 1 image file...
+
 
 ![image](https://github.com/aadennis/BashScripts/assets/11707983/675d579b-10ff-43cc-92ef-e70b58f9e50b)
 
 
 and this one creates a video from a wildcard find:
+
+The command for that is:
+ffmpeg
+-framerate 1/3 (says image plays at 1 third of its normal speed. ie 1 second -> 3 seconds)
+-pattern_type glob
+-i "$fileset" (e.g. "test_artifacts/demo*.JPG")
+-c:v libx264
+-r 30 (fps / frames per second)
+-pix_fmt yuv420p
+outfile.mp4 (not switch for this?)
+
 
 ![image](https://github.com/aadennis/BashScripts/assets/11707983/702cc204-7990-4bbd-87d1-c6b4a50288ae)
 
